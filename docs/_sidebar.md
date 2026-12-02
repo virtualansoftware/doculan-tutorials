@@ -77,6 +77,7 @@
     - [How to Use QR Check-In and Check-Out in a Form?](Forms/Form_CheckIn_CheckOut.md)
     - [How to Use the Payment Field?](Forms/Form_pay_Field.md)
     - [How to Customize the Form Theme?](Forms/Form_Card_Background_Theme)
+    - [How to Use the Zelle Payment Method?](Forms/Form_Zelle_Paymentfield.md)
 
 - **Embedded Esign**
     - [How to use Embedded Esign?](Embedded-Esign/EmbdedEsign.md)
@@ -112,6 +113,12 @@
 
 - **Library Management**
     -  [Library – Documents](Library_Management/Library.md)
+
+---
+
+- **Team Management**
+    
+    -  [ How to Invite and Manage Team Members?](Team_Management/team_management.md)
 
 ---
 
@@ -167,6 +174,7 @@
     <li><a href="#/releaseNotes/version_0.16.0">Version 0.16.0</a></li>
     <li><a href="#/releaseNotes/version_0.17.0">Version 0.17.0</a></li>
     <li><a href="#/releaseNotes/version_0.18.0">Version 0.18.0</a></li>
+    <li><a href="#/releaseNotes/version_0.18.1">Version 0.18.1</a></li>
 </ul>
 
 </details>
