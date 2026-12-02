@@ -1,6 +1,6 @@
 # How to Invite and Manage Team Members?
 
-This guide provides a step-by-step overview of how to invite team members, assign roles, and manage team access in Identilan.ai, ensuring smooth collaboration and secure access control.
+This guide provides a step-by-step overview of how to invite team members, assign roles, and manage team access in Doculan.ai, ensuring smooth collaboration and secure access control.
 
 ## Step 1: Team List
 
