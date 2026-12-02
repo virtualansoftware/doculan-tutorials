@@ -174,6 +174,7 @@
     <li><a href="#/releaseNotes/version_0.16.0">Version 0.16.0</a></li>
     <li><a href="#/releaseNotes/version_0.17.0">Version 0.17.0</a></li>
     <li><a href="#/releaseNotes/version_0.18.0">Version 0.18.0</a></li>
+    <li><a href="#/releaseNotes/version_0.18.1">Version 0.18.1</a></li>
 </ul>
 
 </details>

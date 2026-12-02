@@ -70,8 +70,6 @@ The **Anonymous VDR Tiny URL** allows users to securely share a VDR folder throu
 
 ## 4️⃣ **Payment Field in Form**
 
-### New Feature
-
 The **Payment Field** in Forms allows form creators to collect payments directly from respondents as part of the form submission process. This feature combines data collection and payment processing into a single workflow, making it easier to manage registrations, bookings, applications, and other transactions.
 
 <a href="https://youtu.be/bweFB9LVG5o" target="_blank">
