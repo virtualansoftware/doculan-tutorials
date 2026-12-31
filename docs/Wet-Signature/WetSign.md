@@ -13,12 +13,14 @@ This process ensures compliance with scenarios that require **handwritten signat
 5. Click **E-Sign**.
 6. Place the required fields in the document and click **Send Mail**.
 7. Add the recipient’s **Email ID** and **Name**.
-8. Set the **Validity Date** and **Reminder**.
+8. Add a **mobile number** to enable SMS or Voice OTP verification.
+9. Set the **Validity Date** and **Reminder**.
 
-Under **Security Settings**, you can configure the following options:
-- **OTP Verification**
-- **Certificate**
-- **Wet Signature**
+Under **Security Settings**, We have to enable only the following options:
+- **OTP Verification:** Enable OTP verification before signing using **Email**, **SMS**, or **Voice**.
+- **Certificate:** Attach a completion certificate to the signed document. (Mandatory when a signature field is present.)
+- **Wet Sign:** Allow recipients to sign documents using a physical signature.
+
 
 **Screenshot 1**
 

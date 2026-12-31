@@ -19,7 +19,7 @@ Using the **Co-Signer option**, you can:
 
 2. Enter the recipient’s **Name** and **Email Address**.
 
-<img src=" screenshots\E-Sign_Images\Co-signer2.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
+<img src=" screenshots\Co-Signer\Co-signer2.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
 
 > Add additional recipients as required.
 
@@ -29,16 +29,16 @@ Using the **Co-Signer option**, you can:
 
 3. Locate the **Signing Order** or **Recipient Order section**.
 
-<img src=" screenshots\E-Sign_Images\Co-signer3.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
+<img src=" screenshots\Co-Signer\Co-signer3.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
 
 4. Drag and drop recipients to arrange their signing order.
 5. Place the recipients who should sign together in the **same signing level**.
 
-<img src=" screenshots\E-Sign_Images\Co-signer4.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
+<img src=" screenshots\Co-Signer\Co-signer4.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
 
 6. Recipients placed at the same level will act as Co-Signers.
 
-<img src=" screenshots\E-Sign_Images\Co-signer5.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
+<img src=" screenshots\Co-Signer\Co-signer5.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
 
 > If all recipients are placed in the **same signing order**, it becomes an **unordered signing process**. In this case, all recipients will receive the **E-Sign email simultaneously** and can sign the document independently.
 
@@ -49,7 +49,7 @@ Using the **Co-Signer option**, you can:
 7. Review the recipient order and field assignments.
 8. Click Send to deliver the document.
 
-<img src=" screenshots\E-Sign_Images\Co-signer6.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
+<img src=" screenshots\Co-Signer\Co-signer6.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
 
 ---
 
