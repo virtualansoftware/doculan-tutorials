@@ -167,3 +167,36 @@ Document Label Management helps users maintain an organized document workspace t
 The **Document Label Management** feature in Doculan.ai provides a convenient and structured way to organize and manage documents. With flexible labeling, hierarchical sub-labels, document assignment, label movement, renaming, and deletion capabilities, users can maintain an organized document workspace and improve overall document management efficiency.
 
 By using Document Label Management, users can simplify document categorization, reduce the time spent searching for documents, and maintain better control over their document organization.
+
+**Demo Video:**
+<!-- Inline HTML in Markdown file -->
+<style>
+.video-wrap {
+  border: 2px solid #000;
+  border-radius: 4px;
+  width: 100%;
+  max-width: 800px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+  line-height: 0; /* removes iframe gaps */
+}
+
+.video-wrap iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+</style>
+
+<div class="video-wrap" role="region" aria-label="Demo: Creating an E-Sign">
+  <iframe
+    src="https://www.youtube.com/embed/xjznpx1meWY?si=svo_w7Fd0ysBcIKu" 
+    title="Demo Video"
+    allowfullscreen>
+  </iframe>
+</div>
+
+© Doculan by [Virtualan Software](https://www.virtualan.io)
