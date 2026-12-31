@@ -1,6 +1,6 @@
 # 🚀 Version 0.19.0 – New Enhancements
 
-## 1️⃣ Multi-Channel OTP Verification
+<!-- ## 1️⃣ Multi-Channel OTP Verification
 
 Enhanced authentication security with **SMS and Voice OTP verification** for the Virtualan domain across **Forms, Virtual Data Rooms (VDR), and Document Sharing.**
 
@@ -21,11 +21,11 @@ Users can now verify their identity through SMS-based or voice-call One-Time Pas
 
 <img src="screenshots\releaseNotes\OTP Verification.png" alt="Step 1 — view all Docs" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;">
 
-**Benefit:** Improved account security, flexible user authentication, and enhanced protection for sensitive information across the Virtualan platform.
+**Benefit:** Improved account security, flexible user authentication, and enhanced protection for sensitive information across the Virtualan platform. -->
 
 ---
 
-## 2️⃣ Public Document Sharing
+## 1️⃣ Public Document Sharing
 
 Introduced **Public Document Sharing** functionality, enabling users to share documents through publicly accessible links without requiring individual user invitations.
 
@@ -50,7 +50,7 @@ This enhancement simplifies document distribution and provides a convenient way 
 
 ---
 
-## 3️⃣ Document Label Management
+## 2️⃣ Document Label Management
 
 Introduced **Document Label Management** functionality, enabling users to organize, categorize, and manage documents using customizable labels. This enhancement improves document identification, simplifies organization, and makes it easier to manage documents across the platform.
 
@@ -70,3 +70,28 @@ Introduced **Document Label Management** functionality, enabling users to organi
 **Benefit:** Enhanced document organization, easier identification, and more efficient document management across the platform.
 
 ---
+
+## 3️⃣ Accessibility Preferences
+
+The **Accessibility Preferences** feature in Doculan allows users to customize the application interface based on their accessibility needs. It provides various settings to improve readability, navigation, focus, and overall user experience.
+
+ **Key Highlights:**
+
+1. **Seizure & Motion Safety:** Reduces animations, flashing effects, and visual motion.
+2. **Visual Clarity:** Improves contrast and visibility of interface elements.
+3. **Focus & Attention Support:** Minimizes distractions for better focus.
+4. **Reading Assistance:** Enhances content readability and understanding.
+5. **Keyboard Accessibility:** Supports keyboard-based navigation and interaction.
+6. **Read Aloud:** Reads on-screen content using text-to-speech.
+7. **Reading Comfort:** Improves reading comfort through pointer assistance and contrast settings.
+
+<img src="screenshots\Accessibility Preferences\Accessibility Preferences.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="PDF Scrolling">
+
+ **Panel Controls**
+
+- **ON/OFF Toggle:** Enable or disable individual accessibility settings.
+- **Reset All:** Restore all settings to their defaults.
+- **Accessibility Guide:** View instructions for using accessibility features.
+- **Hide Panel:** Close the Accessibility Preferences panel.
+
+**Benefit:** Users can adjust accessibility preferences based on their individual needs to improve their experience.
