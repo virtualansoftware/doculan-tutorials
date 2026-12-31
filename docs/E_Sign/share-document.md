@@ -28,10 +28,13 @@ It is often used to:
 
 ## Step 2: Configure sharing details:
 
-Once you click Share, a popup or side panel will appear with fields for:
+Once you click **Share**, the **Share Document** popup will appear. Under the **Single** tab, enter the recipient's details in the following fields:
 
-- **Recipient Name**  
-- **Recipient Email Address**  
+- **Recipient Name** – Enter the recipient's full name.
+- **Recipient Email** – Enter the recipient's email address.
+- **Phone Number (Optional)** – Enter the recipient's mobile number for SMS or Voice OTP verification.
+
+To add multiple recipients, click **Add Another Recipient** and enter their details.
 <!-- - **Access Type:**  
   - *View Only* Ã¢â€ â€™ Recipient can view or download.   -->
 
@@ -41,6 +44,13 @@ Once you click Share, a popup or side panel will appear with fields for:
 - **Reminder:** Optionally schedule an email reminder before the link expires.  
 
 <img src=" screenshots\E-Sign_Images\ShareDocument_Set_Reminder.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
+
+You can choose from the following **OTP verification** methods:
+- **Email OTP** – Send the verification code to the recipient's email inbox.
+- **SMS OTP** – Send the verification code to the recipient's mobile number via text message.
+- **Voice OTP** – Deliver the verification code through an automated phone call.
+
+<img src=" screenshots\E-Sign_Images\ShareDocument_OTP_Verification.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
 
 - **Email body:** Add a personalized message to provide context for the recipient.
 - Optionally, click **AI Assist** to generate a professional and well-structured email message automatically.

@@ -85,26 +85,28 @@ Click **Send Mail** to initiate the signing process.
 ### Email Setup:
 1. Select **Single Mail**.  
 2. Enter the recipient's **Name** and **Email Address**.  
+3. Add a **mobile number** to enable SMS or Voice OTP verification.
 
 <img src=" screenshots\E-Sign_Images\Single_mail.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
 
-3. Move the recipient details to arrange them in the **desired signing order**.
+<!-- 4. Move the recipient details to arrange them in the **desired signing order**.
 
-<img src=" screenshots\E-Sign_Images\Single_mail1.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
+<img src=" screenshots\E-Sign_Images\Single_mail1.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document"> -->
 
 4. Choose an **Expiry Date** and **Reminder Options**.
 
 <img src=" screenshots\E-Sign_Images\Set_Reminder.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
 
-Under **Security Settings**, We have to enable only the following options:
-- **OTP Verification**
-- **Certificate**
+5. Under **Security Settings**, We have to enable only the following options:
+- **OTP Verification:** Enable OTP verification before signing using **Email**, **SMS**, or **Voice**.
+- **Certificate:** Attach a completion certificate to the signed document. (Mandatory when a signature field is present.)
+- **Wet Sign:** Allow recipients to sign documents using a physical signature.
 
 <img src=" screenshots\E-Sign_Images\Sec_SS.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
 
-5. Write the email message manually **or** use **AI Assist** to generate it.  
-6. Drag and drop the **document link** placeholder into the message body.
-7. Click **Send Mail**.
+6. Write the email message manually **or** use **AI Assist** to generate it.  
+7. Drag and drop the **document link** placeholder into the message body.
+8. Click **Send Mail**.
 
 <img src=" screenshots\E-Sign_Images\Send_mail.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
 
@@ -160,8 +162,23 @@ When your recipient receives the email:
 
 <img src=" screenshots\E-Sign_Images\receiving email.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
 
-2. They are redirected to the **Doculan Signing Page**.  
-3. They must **verify via OTP** sent to their email.  
+2. Recipients are redirected to the **Doculan Signing Page**, where they must verify their identity before signing the document. 
+3. Doculan provides three OTP verification methods:
+
+- **Email Verification:** Click Send OTP to receive a 6-digit verification code in the recipient's registered email address.
+
+<img src=" screenshots\E-Sign_Images\Email.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
+
+- **SMS Verification:** Enter or confirm the registered mobile number and click Send OTP to receive a one-time verification code via SMS.
+
+<img src=" screenshots\E-Sign_Images\SMS.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
+
+- **Voice Verification:** Select Voice and click Send OTP to receive the verification code through an automated phone call.
+
+<img src=" screenshots\E-Sign_Images\Voice.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
+
+Select the preferred verification method, click **Send OTP**, and complete the OTP verification to proceed with document signing. 
+
 4. Once verified:
    - They can view the contract.
    - Fill in required details.

@@ -30,10 +30,11 @@ The **Virtual Data Room (VDR)** provides a secure and centralized environment fo
 
 ## Step 3: Configure Sharing Settings and Access Permissions
 
-Once you click Share, a popup or side panel will appear with fields for:
+Once you click **Share** , the **Share Folder** popup will appear. Under the Single tab, enter the recipient's details in the following fields:
 
-- **Recipient Name**  
-- **Recipient Email Address**  
+- **Recipient Name** – Enter the recipient's full name.
+- **Recipient Email** – Enter the recipient's email address.
+- **Phone Number (Optional)** – Enter the recipient's mobile number for SMS or Voice OTP verification.
 
 <img src=" screenshots\VDR\VDR5.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
 
@@ -43,10 +44,18 @@ Once you click Share, a popup or side panel will appear with fields for:
 
 <img src=" screenshots\VDR\VDR6.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
 
-- Enable **OTP Verification** to add an extra layer of security for shared folder access.
-- Select the **Access Permission** level.
-- **Viewer:** Allows recipients to view files only. Enable Download Permission if recipients also need to download files.
-- **Editor:** Allows recipients to view, edit, and download files.
+After clicking **Next**, you will proceed to the Security step. Here, you can configure the folder's security settings and access permissions.
+
+- **OTP Verification** – Enable this option to require recipients to verify their identity using a one-time password before accessing the folder.
+  - **Email** – Send the OTP to the recipient's email inbox.
+  - **SMS** – Send the OTP via text message to the recipient's mobile number.
+  - **Voice** – Deliver the OTP through an automated phone call.
+- **Email Verification** – Require recipients to verify their email address and accept the confidentiality notice before accessing the folder.
+
+- **Access Permission** – Choose the level of access granted to recipients:
+  - **Viewer** – Allows recipients to view files only.
+  - **Editor** – Allows recipients to view and edit files.
+- **Download Permission** – Enable this option to allow recipients to download files from the shared folder.
 
 <img src=" screenshots\VDR\VDR.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
 
@@ -74,8 +83,10 @@ The **Confidentiality Agreement** screen in Doculan VDR requires recipients to r
 
 After the folder is shared:
 
-* The recipient will receive an email containing the **folder access link**.
-* An OTP verification popup will appear; the OTP will be sent via email—copy the code and enter it to complete the verification.
+When the recipient opens the s**hared folder link**, the Verify OTP screen will appear if OTP verification is enabled. The recipient can choose their preferred **verification method** from the available options:
+- **Email** – Receive the one-time verification code via email.
+- **SMS** – Receive the verification code via text message.
+- **Voice** – Receive the verification code through an automated phone call.
 
 <img src=" screenshots\VDR\VDR10.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
 

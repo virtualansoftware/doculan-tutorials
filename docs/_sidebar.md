@@ -1,4 +1,4 @@
-﻿﻿
+﻿
  <!-- [Getting started](README.md) -->
  <a href="#/README" class="sidebar-btn">Getting Started</a>
 
@@ -26,6 +26,7 @@
     - [How to Use Email Templates?](E_Sign/Email_Template.md)
     - [How to create Custom Labels?](E_Sign/Custom-Label.md)
 
+
 - **Wet Signature**
     - [How to use Wet-Signature?](Wet-Signature/WetSign.md)
 
@@ -46,6 +47,7 @@
     - [How to share document?](E_Sign/share-document.md)
     - [How to resend shared document?](E_Sign/resend-shared-document.md)
     - [How to cancel shared document?](E_Sign/cancel-shared-document.md)
+    - [How to Use Public Document Sharing?](E_Sign/Public_Share_Documents.md)
 
 ---
 
@@ -103,6 +105,7 @@
     - [How to Merge PDF Files?](PDF_Editor/Merge_pdf.md)
     - [How to Split PDF Files?](PDF_Editor/Split_pdf.md)
     - [How to Manage the Document Lifecycle?](Document/Document_Lifecycle.md)
+    - [How to use Document Label Management?](E_Sign/label-management.md)
 
 ---
 
@@ -118,7 +121,7 @@
 
 - **Team Management**
     
-    -  [ How to Invite and Manage Team Members?](Team_Management/team_management.md)
+    -  [How to Invite and Manage Team Members?](Team_Management/team_management.md)
 
 ---
 
@@ -175,6 +178,7 @@
     <li><a href="#/releaseNotes/version_0.17.0">Version 0.17.0</a></li>
     <li><a href="#/releaseNotes/version_0.18.0">Version 0.18.0</a></li>
     <li><a href="#/releaseNotes/version_0.18.1">Version 0.18.1</a></li>
+    <li><a href="#/releaseNotes/version_0.19.0">Version 0.19.0</a></li>
 </ul>
 
 </details>

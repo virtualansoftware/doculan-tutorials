@@ -56,15 +56,16 @@ Once your parties and fields are set:
 
 1. Click **Send Mail** to open the mailing setup page.  
 2. Choose **Single Mail**.  
-3. Enter all **Party Names and Emails** as added previously.  
-4. Choose the **Expiry Date** and **Reminder Frequency**.  
-5. Write your email content manually or click **AI Assist** to generate it.  
-6. Drag the **Document Link** placeholder into the email body.  
-7. Click **Send Mail**.
+3. Enter the recipient's **Name** and **Email Address**.
+4. Add a **mobile number** to enable **SMS** or **Voice OTP** verification. 
+5. Choose the **Expiry Date** and **Reminder Frequency**.  
+6. Write your email content manually or click **AI Assist** to generate it.  
+7. Drag the **Document Link** placeholder into the email body.  
+8. Click **Send Mail**.
 
 <img src=" screenshots\E-Sign_Images\Multiple_party_mail.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
 
-8. Move the recipient details to arrange them in the **desired signing order**.
+9. Move the recipient details to arrange them in the **desired signing order**.
 
 <img src=" screenshots\E-Sign_Images\Multiple_party_mail1.png" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;" alt="Screenshot for Document">
 

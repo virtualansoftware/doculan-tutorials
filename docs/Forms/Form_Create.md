@@ -53,16 +53,26 @@ Follow the step-by-step instructions to efficiently create, send, manage, and an
 
 #   **Step 2: Navigate to Send the Form**
 
-- Click **Send Form**.
-- Enter the recipient’s **name** and **email address**.
-- Set the **validity date** and configure any **reminders**, if required.
-- Drag & drop the **Form link** and **Fullname** placeholders into the email body
-- Click **Send** to deliver the form to the recipient.
+1. Click **Send Form** to open the Send Form popup.
+2. Under the **Single** tab, enter the recipient's details:
+   - **Name** – Enter the recipient's full name.
+   - **Email** – Enter the recipient's email address.
+   - **Phone (Optional)** – Enter the recipient's mobile number for SMS or Voice OTP verification.
+3. To send the form to multiple recipients, click Add Another Recipient and enter their details.
+4. Click Next to proceed to the **Set Reminder** step and configure reminders as required.
+5. Under the **Security step**, configure the following options:
+   - **OTP Verification** – Enable OTP verification and select Email, SMS, or Voice as the verification method.
+   - **Field Icons** – Choose Hide Icons to display only field labels or Show Icons (Default) to display icons alongside each field label.
+6. Click Next to proceed to the **Mail** step, where you can configure the email content and send the form to the recipients.
 **Screenshot 1:**
 
 <img src="screenshots\Forms\SendForm1.png" alt="Step 1 — Send the Form" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;">
 
 **Screenshot 2:**
+
+<img src="screenshots\Forms\Sendform.png" alt="Step 2 — Send the Form" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;">
+
+**Screenshot 3:**
 
 <img src="screenshots\Forms\SendForm2.png" alt="Step 2 — Send the Form" style="border:2px solid black; border-radius:4px; width:100%; max-width:800px;">
 
@@ -71,10 +81,16 @@ Follow the step-by-step instructions to efficiently create, send, manage, and an
 
 #   **Step 3: Navigate to Recipient Submission**
 
-- The recipient receives the form link via email.
-- Complete the **OTP verification** process to access the form.
-- Fill required fields and click **Submit**
-- After submission, the recipient can preview and download the PDF copy of their response.
+1. nce the recipient receives the form link via email, click the link to open the form.
+2. The **Verify OTP** popup will appear if OTP verification is enabled.
+3. Select the preferred verification method:
+   - **Email** – Receive the OTP via email.
+   - **SMS** – Receive the OTP via text message.
+   - **Voice** – Receive the OTP through an automated phone call.
+4. Click **Send OTP** to receive the verification code through the selected method.
+5. Enter the received OTP to complete the verification process and access the form.
+6. Fill in all the required fields and click Submit to complete the form submission.
+7. After successful submission, the recipient can preview and download a PDF copy of their submitted response.
 
 **Screenshot 1:**
 
